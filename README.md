@@ -10,7 +10,7 @@ It must stay **public**, otherwise the add-ins cannot read it.
 ## Publish a new version
 
 1. Build the add-ins and run `python tools/make_release.py` in the Divit Excel Toolkit project
-   (or ask Claude to do it). It refreshes this folder (`Divit Excel Toolkit\release`).
-2. In GitHub Desktop choose the repository **divit-excel-tool-updates**, commit ("Release ...") and **Push origin**.
+   (or ask Claude to do it). It refreshes the project's `release` folder.
+2. The contents of `release` are uploaded to this repository (Claude does it with your OK).
 
 Within a day every installed add-in shows "A new version is ready" (Help > Check for Updates shows it at once).

@@ -13,8 +13,8 @@ word.notes=Bulk Letters: certificates, letters or receipts for everyone in an Ex
 word.general=files/Divit_Word_Toolkit.dotm
 word.pro=files/Divit_Word_Pro.dotm
 
-ppt.version=0.1.0
-ppt.notes=First version of the Divit PowerPoint tab.|Check & Fix: empty boxes, text that does not fit, mixed fonts, jumping titles, slide numbers, notes and comments - found and fixed in one click.|Bulk Certificates: one design slide and an Excel list give a PDF for each person.|Agenda Slide, Logo on Slides, Save as PDF, Shrink File and Prepare to Send.
+ppt.version=0.2.0
+ppt.notes=Ready to Present: checks the file before it goes to another PC - fonts, old Hindi text, videos kept outside the file, links - and packs everything into one folder with a PDF backup.|Excel Link: write [[Name]] on a slide or insert a table from Excel; one click updates every figure and table when the numbers change.|Bulk Certificates now puts each person's photo on the card: a box with {{Photo}} gets that person's picture (ID cards, catalogues).|KrutiDev to Unicode: old Hindi text becomes Unicode Hindi that shows on every PC and phone.|Check & Fix also finds stretched pictures and old Hindi fonts.
 ppt.general=files/Divit_PowerPoint_Toolkit.ppam
 
 kit.zip=files/Divit_Office_Kit.zip
